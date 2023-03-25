@@ -50,6 +50,11 @@ git restore --staged <filepath>
 
 
 
+# To add all files we made a change
+git add .
+
+
+
 
 
 

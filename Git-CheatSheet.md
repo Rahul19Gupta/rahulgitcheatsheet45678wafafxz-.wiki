@@ -33,7 +33,7 @@ git log
 # current branch where you are
 git branch
 
-# to checkout from current branch
+# to checkout new_branch from current branch
 git checkout -b <branch_name>
 
 
@@ -46,12 +46,27 @@ git reset
 git restore --staged <filepath>
 
 
-# Revert back from Commit Repository to Staging
+**** Revert back from Remote Repo (Local) to Staging Area ****
+git reset --soft HEAD~1 (1 Commit back)
+git reset --soft <commit_id>
 
 
-
-# To add all files we made a change
+** To add all files we made a change**
 git add .
+
+
+**** Revert back from Remote Repo (Local) to Staging Area **** 
+** Revert code from working, staging directory (It will delete permanently)**
+git reset --hard HEAD~1
+
+
+**TroubleShooting**
+**To know what all happened in your working directory**
+git reflog
+
+
+
+
 
 
 

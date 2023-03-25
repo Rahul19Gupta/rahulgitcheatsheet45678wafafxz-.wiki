@@ -46,47 +46,47 @@ git reset
 git restore --staged <filepath>
 
 
-**** Revert back from Remote Repo (Local) to Staging Area ****
+# Revert back from Remote Repo (Local) to Staging Area
 git reset --soft HEAD~1 (1 Commit back)
 git reset --soft HEAD <commit_id>
 
 
-** To add all files we made a change**
+# To add all files we made a change
 git add .
 
 
-**** Revert back from Remote Repo (Local) to Staging Area **** 
-** Revert code from working, staging directory (It will delete permanently)**
+# Revert back from Remote Repo (Local) to Staging Area 
+# Revert code from working, staging directory (It will delete permanently)
 git reset --hard HEAD~1
 
 
-**TroubleShooting**
-**To know what all happened in your working directory**
+# TroubleShooting
+# To know what all happened in your working directory
 git reflog
 
-**To push Code**
+# To push Code
 git push origin <branch-name>
 
 
-**Revert the merged commit**
+# Revert the merged commit
 git reset --hard HEAD~1
 git push origin master -f
 
-** Merge master changes to diff branch***
+# Merge master changes to diff branch
 git checkout master
 git pull
 git checkout branch
 git merge master
 
 
-**Steps to Rebase** 
+# Steps to Rebase
 git checkout master
 git pull
 git checkout branch
 git rebase master
 
 
-**How Squash Commits With Rebase**
+# How Squash Commits With Rebase
 Squash means combine multiple commits into one single commit
 git rebase -i HEAD~2 (top two commits will be squashed to one commit)
 

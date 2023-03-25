@@ -48,7 +48,7 @@ git restore --staged <filepath>
 
 **** Revert back from Remote Repo (Local) to Staging Area ****
 git reset --soft HEAD~1 (1 Commit back)
-git reset --soft <commit_id>
+git reset --soft HEAD <commit_id>
 
 
 ** To add all files we made a change**
@@ -63,6 +63,23 @@ git reset --hard HEAD~1
 **TroubleShooting**
 **To know what all happened in your working directory**
 git reflog
+
+**To push Code**
+git push origin <branch-name>
+
+
+**Revert the merged commit**
+git reset --hard HEAD~1
+git push origin master -f
+
+** Merge master changes to diff branch***
+git pull
+git merge master
+
+
+
+
+
 
 
 

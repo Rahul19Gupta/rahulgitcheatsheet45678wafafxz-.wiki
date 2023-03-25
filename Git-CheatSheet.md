@@ -97,6 +97,18 @@ squash commit3
 
 commit2,commit3 --merge--> commit1
 
+# How to edit last commit
+git add missedfile
+git commit --amend
+
+# to replace last commit message
+git commit --amend -m "message"
+
+# To see changes went in last commit
+git show
+
+# How to move commit from one branch to another branch
+
 
 
 

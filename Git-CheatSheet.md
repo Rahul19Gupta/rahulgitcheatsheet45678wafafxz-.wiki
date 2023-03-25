@@ -73,8 +73,29 @@ git reset --hard HEAD~1
 git push origin master -f
 
 ** Merge master changes to diff branch***
+git checkout master
 git pull
+git checkout branch
 git merge master
+
+
+**Steps to Rebase** 
+git checkout master
+git pull
+git checkout branch
+git rebase master
+
+
+**How Squash Commits With Rebase**
+Squash means combine multiple commits into one single commit
+git rebase -i HEAD~2 (top two commits will be squashed to one commit)
+
+commit message
+pick commit1              
+squash commit2
+squash commit3
+
+commit2,commit3 --merge--> commit1
 
 
 

@@ -116,12 +116,55 @@ git cherry-pick --continue
 
 # What is git bisect and how to identify the fault commit from history (Binary Search Algorithm)
 git bisect start
-git bisect bad commit_refrerence
+git bisect bad commit_reference
 git bisect good commit_reference
 check application if not working
 git bisect bad
 check application if working
 git bisect good
+# to get out of bisect mode
+git bisect reset
+
+
+# How to time travel to previous commit without disturbing latest commits or commits after that commit
+git checkout commit_id (Detached Head State)
+git checkout -b bugbranch
+fix the bug
+git add 
+git commit
+git cherry-pick commit_id
+
+# Switch back from detach head state to attach head state
+git checkout master
+
+ 
+# Switch from branch1 to branch2 then branch1 chnages will come to branch2
+git stash branch1
+Move to branch2
+Make the change
+Move to branch1
+git stash pop
+# To remove that change from branch2
+git restore <filepath>
+
+# Who has made changes to a certain file and what changes he has made
+git blame <filepath>
+
+# To revert commit
+git revert <commit_id>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

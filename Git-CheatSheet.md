@@ -108,6 +108,20 @@ git commit --amend -m "message"
 git show
 
 # How to move commit from one branch to another branch
+copy commitid from 1st branch
+git checkout secondbranch
+git cherry-pick <commit_id>
+if conflicts come resolve conflicts
+git cherry-pick --continue
+
+# What is git bisect and how to identify the fault commit from history (Binary Search Algorithm)
+git bisect start
+git bisect bad commit_refrerence
+git bisect good commit_reference
+check application if not working
+git bisect bad
+check application if working
+git bisect good
 
 
 

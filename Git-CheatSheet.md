@@ -5,6 +5,10 @@ git config --global user.name <username>
 git config --global user.email <EMAIL>
 
 
+# Move file from staging area to working directory
+git reset HEAD~1
+
+
 # status of your workspace
 git status
 

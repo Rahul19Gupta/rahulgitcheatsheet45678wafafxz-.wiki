@@ -158,6 +158,10 @@ git blame <filepath>
 git revert <commit_id>
 
 
+# To revert already old commited file
+git checkout <commit_id>~1 
+
+
 
 
 

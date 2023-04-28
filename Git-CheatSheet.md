@@ -162,6 +162,10 @@ git revert <commit_id>
 git checkout <commit_id>~1 
 
 
+# To remove commited files
+git rm --cached <filepath>
+
+
 
 
 
